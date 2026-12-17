@@ -1,3 +1,5 @@
+<img src="logo.png" width="128" alt="AggreGate logo">
+
 # AggreGate
 
 Flow cytometry analysis from the Polymenidou Lab, University of Zurich.
